@@ -2,83 +2,161 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Dream PC Build</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My ₹1 Lakh Dream PC Build</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: #121212;
-      color: #ffffff;
-      padding: 20px;
+    * {
+      box-sizing: border-box;
     }
-    h1 { color: #00d4ff; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      padding: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #38bdf8;
+      margin-bottom: 6px;
+    }
+    p.subtitle {
+      color: #94a3b8;
+      margin-top: 0;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 15px;
+      background-color: #1e293b;
+      border-radius: 8px;
+      overflow: hidden;
     }
     th, td {
-      border: 1px solid #333;
-      padding: 10px;
+      border: 1px solid #334155;
+      padding: 12px 14px;
       text-align: left;
     }
-    th { background-color: #1f1f1f; }
-    tr:hover { background-color: #1a1a1a; }
+    th {
+      background-color: #0284c7;
+      color: #ffffff;
+    }
+    tr:hover {
+      background-color: #273549;
+    }
+    .store-tag {
+      font-size: 0.85rem;
+      color: #38bdf8;
+      font-weight: bold;
+    }
+    .total-row {
+      background-color: #0f172a;
+      font-size: 1.05rem;
+    }
+    footer {
+      margin-top: 20px;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
-  <h1>My ₹1 Lakh Dream PC Build</h1>
-  <p>Target specs for 1440p gaming and coding.</p>
 
-  <table>
-    <tr>
-      <th>Part</th>
-      <th>Model</th>
-      <th>Approx. Price</th>
-    </tr>
-    <tr>
-      <td>CPU</td>
-      <td>AMD Ryzen 5 5600</td>
-      <td>₹13,069</td>
-    </tr>
-    <tr>
-      <td>GPU</td>
-      <td>ASRock Intel Arc B570 10GB</td>
-      <td>₹34,465</td>
-    </tr>
-    <tr>
-      <td>Monitor</td>
-      <td>Acer Nitro 27" 1440p 200Hz</td>
-      <td>₹14,000</td>
-    </tr>
-    <tr>
-      <td>Motherboard</td>
-      <td>Gigabyte B550M K WIFI6E</td>
-      <td>~₹8,200–₹8,800</td>
-    </tr>
-    <tr>
-      <td>RAM</td>
-      <td>EVM 16GB (2×8GB) DDR4 3200MHz</td>
-      <td>₹9,300</td>
-    </tr>
-    <tr>
-      <td>SSD</td>
-      <td>Crucial P3 500GB PCIe 3.0 NVMe M.2 2280</td>
-      <td>₹5,224–₹7,100</td>
-    </tr>
-    <tr>
-      <td>PSU</td>
-      <td>Cooler Master MWE Bronze 650 V3 650W ATX 3.1</td>
-      <td>~₹4,800–₹5,300</td>
-    </tr>
-    <tr>
-      <td>Cabinet</td>
-      <td>Ant Esports 205 Mini 6F Mid Tower (Black)</td>
-      <td>~₹3,200–₹3,600</td>
-    </tr>
-    <tr>
-      <td colspan="2"><strong>Estimated Total</strong></td>
-      <td><strong>~₹92,250 – ₹95,650</strong></td>
-    </tr>
-  </table>
+  <header>
+    <h1>My ₹1 Lakh Dream PC Build (With GPU)</h1>
+    <p class="subtitle">1440p Gaming &amp; Coding Rig — Built by @SAROUBRO</p>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Selected Model</th>
+          <th>Store</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CPU</td>
+          <td>AMD Ryzen 5 5600 (6 Cores, 12 Threads)</td>
+          <td><span class="store-tag">Vedant</span></td>
+          <td>₹12,350</td>
+        </tr>
+        <tr>
+          <td>Motherboard</td>
+          <td>Gigabyte B550M K WIFI6E</td>
+          <td><span class="store-tag">Vedant</span></td>
+          <td>₹9,840</td>
+        </tr>
+        <tr>
+          <td>Graphics Card</td>
+          <td>ASRock Intel Arc B570 Challenger OC 10GB</td>
+          <td><span class="store-tag">MODx</span></td>
+          <td>₹34,465</td>
+        </tr>
+        <tr>
+          <td>RAM</td>
+          <td>Patriot Viper Elite II 16GB (2×8GB) DDR4 3200MHz CL18</td>
+          <td><span class="store-tag">Amazon</span></td>
+          <td>₹10,999</td>
+        </tr>
+        <tr>
+          <td>SSD</td>
+          <td>Adata XPG Gammix S60 512GB PCIe Gen4 NVMe M.2</td>
+          <td><span class="store-tag">Vedant</span></td>
+          <td>₹9,930</td>
+        </tr>
+        <tr>
+          <td>PSU</td>
+          <td>Cooler Master MWE Bronze 650 V3 650W ATX 3.1</td>
+          <td><span class="store-tag">Vedant</span></td>
+          <td>₹5,240</td>
+        </tr>
+        <tr>
+          <td>Cabinet</td>
+          <td>Ant Esports 205 Mini 6F Mid Tower (White)</td>
+          <td><span class="store-tag">Vedant</span></td>
+          <td>₹3,310</td>
+        </tr>
+        <tr>
+          <td>Monitor</td>
+          <td>Acer Nitro VG270U X1 27" 1440p 200Hz IPS</td>
+          <td><span class="store-tag">Amazon</span></td>
+          <td>₹13,599</td>
+        </tr>
+        <tr>
+          <td>Keyboard &amp; Mouse</td>
+          <td>Ant Esports KM545 Gaming Combo</td>
+          <td><span class="store-tag">Vedant / Online</span></td>
+          <td>₹850</td>
+        </tr>
+        <tr>
+          <td>Webcam</td>
+          <td>Kreo Owl Lite Full HD 1080p Webcam</td>
+          <td><span class="store-tag">Amazon</span></td>
+          <td>₹1,999</td>
+        </tr>
+        <tr>
+          <td>Operating System</td>
+          <td>Windows 11 (Unactivated Free Edition)</td>
+          <td><span class="store-tag">Microsoft</span></td>
+          <td>₹0</td>
+        </tr>
+        <tr class="total-row">
+          <td colspan="3"><strong>Grand Total (Complete Setup)</strong></td>
+          <td><strong>₹1,02,582</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>Updated using Modern HTML5 &amp; CSS3 — Chapter 1 Complete!</p>
+  </footer>
+
 </body>
 </html>
